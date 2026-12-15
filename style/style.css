@@ -794,7 +794,6 @@ body {
     transform: translateY(0);
   }
 }
-/* 1. Define the fade + slide animation */
 @keyframes fadeSlideDown {
   0% {
     opacity: 0;
@@ -815,14 +814,11 @@ body {
     width: 100%;
     background-color: #24C981;
     padding: 1rem 0;
-    /* Hidden / Closed State */
     opacity: 0;
     visibility: hidden;
-    pointer-events: none; /* Prevents accidental clicks while invisible */
     transform: translateY(-15px);
     transition: opacity 0.3s ease, transform 0.3s ease, visibility 0.3s ease;
   }
-  /* Open State (Triggered when .open is added) */
   .nav-links.open {
     opacity: 1;
     visibility: visible;

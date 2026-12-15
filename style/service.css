@@ -498,33 +498,25 @@ body {
     transform: translateY(-15px);
   }
 }
-/* 2. EVERYTHING BELOW MUST STAY INSIDE @media (max-width: 768px) */
 @media (max-width: 768px) {
-  .logo, .menu-toggle {
-    position: relative;
-    z-index: 1001;
-  }
   .nav-links {
-    display: none;
+    display: flex;
     flex-direction: column;
-    align-items: center;
-    justify-content: flex-start;
-    position: fixed;
-    inset: 0;
-    width: 100vw;
-    height: 100vh;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
     background-color: #24C981;
-    padding-top: 120px;
-    gap: 18px;
-    z-index: 999;
+    padding: 1rem 0;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-15px);
+    transition: opacity 0.3s ease, transform 0.3s ease, visibility 0.3s ease;
   }
   .nav-links.open {
-    display: flex;
-    animation: fadeSlideDown 0.3s ease forwards;
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transform: translateY(0);
   }
-  .nav-links.closing {
-    display: flex;
-    animation: fadeSlideUp 0.3s ease forwards;
-  }
-  /* ...your other mobile styles (.active, .appointment, .hero-grid, etc.) stay inside here... */
-} /* <--- MAKE SURE THIS CLOSING BRACKET IS AT THE VERY BOTTOM *//*# sourceMappingURL=service.css.map */
+}/*# sourceMappingURL=service.css.map */

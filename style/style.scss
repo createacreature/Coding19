@@ -788,3 +788,35 @@ body {
     transform: translateY(0);
   }
 }
+
+/* 1. Define the fade + slide animation */
+@keyframes fadeSlideDown {
+  0% {
+    opacity: 0;
+    transform: translateY(-15px); /* Starts slightly above */
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);     /* Settles into normal position */
+  }
+}
+
+/* 2. Mobile menu default hidden state */
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 100%; /* Places it directly below the navbar */
+    left: 0;
+    width: 100%;
+    background-color: #fff;
+    padding: 1rem 0;
+  }
+
+  /* 3. Trigger the keyframe animation when .open is toggled */
+  .nav-links.open {
+    display: flex;
+    animation: fadeSlideDown 0.35s ease forwards;
+  }
+}

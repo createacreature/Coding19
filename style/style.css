@@ -820,7 +820,6 @@ body {
     visibility: hidden;
     pointer-events: none; /* Prevents accidental clicks while invisible */
     transform: translateY(-15px);
-    /* Controls both fade-in and fade-out */
     transition: opacity 0.3s ease, transform 0.3s ease, visibility 0.3s ease;
   }
   /* Open State (Triggered when .open is added) */

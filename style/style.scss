@@ -801,6 +801,18 @@ body {
   }
 }
 
+/* 1. Define the fade + slide animation */
+@keyframes fadeSlideDown {
+  0% {
+    opacity: 0;
+    transform: translateY(-15px); /* Starts slightly above */
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);     /* Settles into normal position */
+  }
+}
+
 /* 2. Mobile menu default hidden state */
 @media (max-width: 768px) {
   .nav-links {

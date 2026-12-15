@@ -498,4 +498,33 @@ body {
     pointer-events: auto;
     transform: translateY(0);
   }
+}
+.logo,
+.menu-toggle {
+  position: relative;
+  z-index: 1001;
+}
+
+.nav-links {
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  /* Covers the entire screen edge-to-edge */
+  position: fixed;
+  inset: 0; /* Shortcut for top: 0; right: 0; bottom: 0; left: 0; */
+  width: 100vw;
+  height: 100vh;
+  background-color: #2ecc71; /* Match your exact header green */
+  padding-top: 120px; /* Pushes links down below your logo & X */
+  gap: 18px;
+  z-index: 1000;
+}
+.nav-links.open {
+  display: flex;
+  animation: fadeSlideDown 0.3s ease forwards;
+}
+.nav-links.closing {
+  display: flex;
+  animation: fadeSlideUp 0.3s ease forwards;
 }/*# sourceMappingURL=service.css.map */

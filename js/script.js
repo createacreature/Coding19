@@ -41,3 +41,8 @@ if (menuToggle && navLinks) {
   });
 
 }
+
+menuToggle.addEventListener('click', () => {
+  menuToggle.classList.toggle('active');
+  navLinks.classList.toggle('open');
+});
